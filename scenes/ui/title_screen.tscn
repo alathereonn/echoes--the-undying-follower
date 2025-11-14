@@ -1,0 +1,159 @@
+[gd_scene load_steps=8 format=3 uid="uid://bgs5wy4h1321v"]
+
+[ext_resource type="Script" uid="uid://g7j11grs255d" path="res://scripts/ui/TitleScreen.gd" id="1_aqpy5"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="1_eb34j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eb34j"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aqpy5"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w8uqo"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a4ium"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w8uqo"]
+
+[node name="Title Screen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_aqpy5")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_eb34j")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -152.0
+offset_top = -194.0
+offset_right = 152.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(8.123444, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_eb34j")
+theme_override_font_sizes/font_size = 45
+text = "ECHOES"
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -212.5
+offset_top = -140.0
+offset_right = 212.5
+offset_bottom = 14.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_eb34j")
+theme_override_font_sizes/font_size = 25
+text = "The Undying Follower"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -137.25
+offset_top = -31.0
+offset_right = 137.25
+offset_bottom = 105.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.86
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.641934, 0.641934, 0.641934, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.69965345, 0.69965345, 0.69965345, 1)
+theme_override_constants/h_separation = -10
+theme_override_fonts/font = ExtResource("1_eb34j")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_aqpy5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w8uqo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_a4ium")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_w8uqo")
+text = "BEGIN"
+alignment = 0
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.86
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.641934, 0.641934, 0.641934, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.69965345, 0.69965345, 0.69965345, 1)
+theme_override_constants/h_separation = -10
+theme_override_fonts/font = ExtResource("1_eb34j")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_aqpy5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w8uqo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_a4ium")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_w8uqo")
+text = "OPTIONS"
+alignment = 0
+
+[node name="Button3" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.86
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.641934, 0.641934, 0.641934, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.69965345, 0.69965345, 0.69965345, 1)
+theme_override_constants/h_separation = -10
+theme_override_fonts/font = ExtResource("1_eb34j")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_aqpy5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w8uqo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_a4ium")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_w8uqo")
+text = "EXTRAS"
+alignment = 0
+
+[node name="Button4" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.86
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.641934, 0.641934, 0.641934, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.69965345, 0.69965345, 0.69965345, 1)
+theme_override_constants/h_separation = -10
+theme_override_fonts/font = ExtResource("1_eb34j")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_aqpy5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w8uqo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_a4ium")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_w8uqo")
+text = "QUIT"
+alignment = 0
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_extras_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_quit_pressed"]

@@ -1,0 +1,44 @@
+[gd_scene load_steps=4 format=3 uid="uid://b7ancr0pnorb6"]
+
+[ext_resource type="Script" uid="uid://bmos00cqvgovo" path="res://scenes/lore/LoreReader.gd" id="1_2fgk5"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="2_trbwr"]
+[ext_resource type="AudioStream" uid="uid://d2ad347suubhi" path="res://assets/sfx/interactable.wav" id="3_qk4vx"]
+
+[node name="LoreReader" type="CanvasLayer"]
+process_mode = 2
+script = ExtResource("1_2fgk5")
+
+[node name="Panel" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_right = 1915.0
+offset_bottom = 1074.0
+color = Color(0, 0, 0, 1)
+
+[node name="LoreLabel" type="RichTextLabel" parent="Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_colors/default_color = Color(0.61745477, 0.61745477, 0.6174547, 1)
+theme_override_fonts/normal_font = ExtResource("2_trbwr")
+theme_override_font_sizes/normal_font_size = 30
+
+[node name="HintLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_trbwr")
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+
+[node name="SfxOpen" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_qk4vx")
+bus = &"SFX"

@@ -1,0 +1,50 @@
+[gd_scene load_steps=5 format=3 uid="uid://chxxyahle3qpr"]
+
+[ext_resource type="Script" uid="uid://3htjetipwhyt" path="res://scenes/ui/death_scene.gd" id="1_60ncr"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="2_tif5d"]
+[ext_resource type="AudioStream" uid="uid://bdw626wgy3wer" path="res://assets/sfx/memento.wav" id="3_kxgug"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ypip"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="DeathScene" type="CanvasLayer"]
+script = ExtResource("1_60ncr")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8ypip")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.44200003
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -246.5
+offset_top = 36.639954
+offset_right = 246.5
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_tif5d")
+theme_override_font_sizes/font_size = 46
+text = "memento mori."
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_kxgug")
+bus = &"SFX"

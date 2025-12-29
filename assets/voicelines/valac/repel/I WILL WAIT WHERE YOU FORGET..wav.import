@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://4cl4xn1xaxk5"
+path="res://.godot/imported/I WILL WAIT WHERE YOU FORGET..wav-ff2ea0cc56a7539e3ad28aac2e5fe46b.sample"
+
+[deps]
+
+source_file="res://assets/voicelines/valac/repel/I WILL WAIT WHERE YOU FORGET..wav"
+dest_files=["res://.godot/imported/I WILL WAIT WHERE YOU FORGET..wav-ff2ea0cc56a7539e3ad28aac2e5fe46b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

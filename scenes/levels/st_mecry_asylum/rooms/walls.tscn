@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://cxh2fvtclgq7o"]
+
+[ext_resource type="Texture2D" uid="uid://cmjdoc6ygie7j" path="res://assets/sprites/environment/Screenshot 2025-12-22 155118.png" id="1_vgv3q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4htkk"]
+size = Vector2(290.5, 281)
+
+[node name="walls" type="StaticBody2D"]
+position = Vector2(32, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-11, 15.999998)
+scale = Vector2(0.761658, 0.7572944)
+texture = ExtResource("1_vgv3q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-10.25, 16)
+shape = SubResource("RectangleShape2D_4htkk")
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="."]
+position = Vector2(0, 3)
+radius = 13.78
+vertices = PackedVector2Array(-156, -130, 134, -127, 136, 157, -157, 159)

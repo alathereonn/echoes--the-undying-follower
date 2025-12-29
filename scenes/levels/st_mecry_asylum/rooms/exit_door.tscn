@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://bcwc0qewmk1su"]
+
+[ext_resource type="Script" uid="uid://dewjgqcr055ef" path="res://scripts/core/exit_door.gd" id="1_m0d4n"]
+[ext_resource type="Texture2D" uid="uid://bxoicivjn3e28" path="res://assets/sprites/environment/Screenshot 2025-12-23 233501.png" id="2_l8tfo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxnmm"]
+size = Vector2(82, 91.25)
+
+[node name="ExitDoor" type="Area2D"]
+script = ExtResource("1_m0d4n")
+win_scene_path = "uid://crhojmswlgu2f"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-2.3841858e-07, 1.1920929e-07)
+scale = Vector2(0.81971157, 0.7845745)
+texture = ExtResource("2_l8tfo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 26.625)
+shape = SubResource("RectangleShape2D_oxnmm")

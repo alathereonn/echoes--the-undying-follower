@@ -1,0 +1,291 @@
+[gd_scene load_steps=38 format=3 uid="uid://dyawgy186hh7a"]
+
+[ext_resource type="Texture2D" uid="uid://c4tk3k36hgq7f" path="res://assets/sprites/characters/Valac.png" id="1_j345y"]
+[ext_resource type="Script" uid="uid://0mxgyt215ghd" path="res://scenes/characters/valac.gd" id="1_yfnlh"]
+[ext_resource type="AudioStream" uid="uid://gc6ew8ucqx6f" path="res://assets/voicelines/valac/attack/DON’T TURN AROUND.wav" id="2_witis"]
+[ext_resource type="AudioStream" uid="uid://bg2ffvxpfvhxk" path="res://assets/voicelines/valac/attack/0333..wav" id="3_ve4jt"]
+[ext_resource type="AudioStream" uid="uid://btnew5cgn0w2x" path="res://assets/sfx/Hit.wav" id="3_yb4rg"]
+[ext_resource type="AudioStream" uid="uid://bmlig3bf62xgg" path="res://assets/voicelines/valac/attack/BLOOD.wav" id="4_j8vq1"]
+[ext_resource type="AudioStream" uid="uid://datyd5jmwsysc" path="res://assets/voicelines/valac/attack/REDDE SANGUINEM.wav" id="5_euekm"]
+[ext_resource type="AudioStream" uid="uid://bykxkkrou6jg8" path="res://assets/voicelines/valac/repel/I GO… BUT I DO NOT LEAVE.wav" id="6_a2v5y"]
+[ext_resource type="AudioStream" uid="uid://lgkvfn4ukl33" path="res://assets/voicelines/valac/repel/I WILL RETURN YOU TO THE PATH..wav" id="7_atewv"]
+[ext_resource type="AudioStream" uid="uid://4cl4xn1xaxk5" path="res://assets/voicelines/valac/repel/I WILL WAIT WHERE YOU FORGET..wav" id="8_sw784"]
+[ext_resource type="AudioStream" uid="uid://qi7k882nf67e" path="res://assets/voicelines/valac/repel/IN ANGULIS HABITO..wav" id="9_yl132"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yfnlh"]
+size = Vector2(54, 52)
+
+[sub_resource type="Animation" id="Animation_fvbij"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_witis"]
+resource_name = "idle_down"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_ovbjk"]
+resource_name = "idle_left"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_3c0jw"]
+resource_name = "idle_right"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_16gjn"]
+resource_name = "idle_up"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_alfay"]
+resource_name = "walk_down"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 1]
+}
+
+[sub_resource type="Animation" id="Animation_rf1jm"]
+resource_name = "walk_left"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 1]
+}
+
+[sub_resource type="Animation" id="Animation_yb4rg"]
+resource_name = "walk_right"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 1]
+}
+
+[sub_resource type="Animation" id="Animation_htrlf"]
+resource_name = "walk_up"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ve4jt"]
+_data = {
+&"RESET": SubResource("Animation_fvbij"),
+&"idle_down": SubResource("Animation_witis"),
+&"idle_left": SubResource("Animation_ovbjk"),
+&"idle_right": SubResource("Animation_3c0jw"),
+&"idle_up": SubResource("Animation_16gjn"),
+&"walk_down": SubResource("Animation_alfay"),
+&"walk_left": SubResource("Animation_rf1jm"),
+&"walk_right": SubResource("Animation_yb4rg"),
+&"walk_up": SubResource("Animation_htrlf")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_j345y"]
+animation = &"idle_down"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_yfnlh"]
+animation = &"idle_right"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_yb4rg"]
+animation = &"idle_up"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fvbij"]
+animation = &"idle_left"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_rf1jm"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_j345y")
+blend_point_0/pos = Vector2(0, 1.1)
+blend_point_1/node = SubResource("AnimationNodeAnimation_yfnlh")
+blend_point_1/pos = Vector2(1, 0)
+blend_point_2/node = SubResource("AnimationNodeAnimation_yb4rg")
+blend_point_2/pos = Vector2(0, -1.1)
+blend_point_3/node = SubResource("AnimationNodeAnimation_fvbij")
+blend_point_3/pos = Vector2(-1, 0)
+min_space = Vector2(-1, -1.1)
+max_space = Vector2(1, 1.1)
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_htrlf"]
+animation = &"walk_left"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_alfay"]
+animation = &"walk_up"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3c0jw"]
+animation = &"walk_right"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ovbjk"]
+animation = &"walk_left"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_16gjn"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_htrlf")
+blend_point_0/pos = Vector2(0, 1.1)
+blend_point_1/node = SubResource("AnimationNodeAnimation_alfay")
+blend_point_1/pos = Vector2(0, -1.1)
+blend_point_2/node = SubResource("AnimationNodeAnimation_3c0jw")
+blend_point_2/pos = Vector2(1, 0)
+blend_point_3/node = SubResource("AnimationNodeAnimation_ovbjk")
+blend_point_3/pos = Vector2(-1, 0)
+min_space = Vector2(-1, -1.1)
+max_space = Vector2(1, 1.1)
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_witis"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ve4jt"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_j8vq1"]
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_euekm"]
+states/Start/position = Vector2(202, 100)
+states/idle/node = SubResource("AnimationNodeBlendSpace2D_rf1jm")
+states/idle/position = Vector2(319, 100)
+states/walk/node = SubResource("AnimationNodeBlendSpace2D_16gjn")
+states/walk/position = Vector2(449, 100)
+transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_witis"), "idle", "walk", SubResource("AnimationNodeStateMachineTransition_ve4jt"), "walk", "idle", SubResource("AnimationNodeStateMachineTransition_j8vq1")]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yb4rg"]
+size = Vector2(104, 191)
+
+[node name="valac" type="CharacterBody2D" node_paths=PackedStringArray("player")]
+script = ExtResource("1_yfnlh")
+player = NodePath(".")
+respawn_after_banish_min = 8.0
+respawn_after_banish_max = 16.0
+respawn_after_hit_min = 6.0
+respawn_after_hit_max = 12.0
+voice_spawn = Array[AudioStream]([ExtResource("2_witis"), ExtResource("3_ve4jt"), ExtResource("4_j8vq1"), ExtResource("5_euekm")])
+voice_banish = Array[AudioStream]([ExtResource("6_a2v5y"), ExtResource("7_atewv"), ExtResource("8_sw784"), ExtResource("9_yl132")])
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_j345y")
+hframes = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-3.5, 99)
+shape = SubResource("RectangleShape2D_yfnlh")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+avoidance_enabled = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ve4jt")
+}
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+tree_root = SubResource("AnimationNodeStateMachine_euekm")
+anim_player = NodePath("../AnimationPlayer")
+parameters/idle/blend_position = Vector2(0, 0)
+parameters/walk/blend_position = Vector2(0, 0)
+
+[node name="Hitbox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(-3, 27.5)
+shape = SubResource("RectangleShape2D_yb4rg")
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_yb4rg")
+bus = &"SFX"
+
+[node name="Voice" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"

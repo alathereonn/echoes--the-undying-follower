@@ -1,0 +1,226 @@
+[gd_scene load_steps=11 format=3 uid="uid://b1m868tlx1508"]
+
+[ext_resource type="Script" uid="uid://d0wet7rkwbbn1" path="res://scripts/OptionsMenu.gd" id="1_5jsow"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="2_enpjp"]
+[ext_resource type="AudioStream" uid="uid://cmfcuyorkjfb3" path="res://assets/sfx/Confim.wav" id="3_br56t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5jsow"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fc5mg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jvtuq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kiod3"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_338nn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_enpjp"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_br56t"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="OptionMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5jsow")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5jsow")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 179.0
+offset_right = 734.0
+offset_bottom = 441.0
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "CONTROLS
+Move : WASD / Arrow Keys
+Run : SHIFT
+Interact : E
+Protect Yourself : Directional (WASD) and HOLD SPACE
+Pause / Menu : ESC
+
+When you’re ready to breathe again,
+close it—
+before it learns the sound of your fear."
+
+[node name="Label2" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 116.0
+offset_right = 287.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 45
+text = "OPTIONS"
+
+[node name="Label3" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -530.0
+offset_top = -36.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 26
+text = "©2025. Zakaria Fattawari."
+
+[node name="AudioContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 477.0
+offset_right = 948.0
+offset_bottom = 740.0
+theme_override_constants/separation = 30
+
+[node name="AudioGrid" type="GridContainer" parent="Panel/AudioContainer"]
+layout_mode = 2
+theme_override_constants/v_separation = 34
+columns = 3
+
+[node name="MasterLabel" type="Label" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "MASTER"
+
+[node name="MasterSlider" type="HSlider" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+focus_mode = 0
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="MasterValue" type="Label" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "1"
+
+[node name="MusicLabel" type="Label" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "MUSIC"
+
+[node name="MusicSlider" type="HSlider" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+focus_mode = 0
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="MusicValue" type="Label" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "1"
+
+[node name="SfxLabel" type="Label" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "SFX"
+
+[node name="SfxSlider" type="HSlider" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+focus_mode = 0
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="SfxValue" type="Label" parent="Panel/AudioContainer/AudioGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "1"
+
+[node name="DisplayGrid" type="GridContainer" parent="Panel/AudioContainer"]
+layout_mode = 2
+theme_override_constants/v_separation = 34
+columns = 3
+
+[node name="ResolutionLabel" type="Label" parent="Panel/AudioContainer/DisplayGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "RESOLUTION"
+
+[node name="Label" type="Control" parent="Panel/AudioContainer/DisplayGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ResolutionValue" type="Button" parent="Panel/AudioContainer/DisplayGrid"]
+layout_mode = 2
+focus_mode = 0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_fc5mg")
+theme_override_styles/focus = SubResource("StyleBoxFlat_jvtuq")
+text = "1920x1080"
+
+[node name="FullScreenLabel" type="Label" parent="Panel/AudioContainer/DisplayGrid"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+text = "FULLSCREEN"
+
+[node name="Label2" type="Control" parent="Panel/AudioContainer/DisplayGrid"]
+layout_mode = 2
+
+[node name="FullScreenValue" type="Button" parent="Panel/AudioContainer/DisplayGrid"]
+layout_mode = 2
+focus_mode = 0
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_kiod3")
+theme_override_styles/focus = SubResource("StyleBoxFlat_338nn")
+text = "On"
+
+[node name="Back" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 777.0
+offset_right = 176.0
+offset_bottom = 800.0
+focus_mode = 0
+theme_override_fonts/font = ExtResource("2_enpjp")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_enpjp")
+theme_override_styles/focus = SubResource("StyleBoxFlat_br56t")
+text = "BACK"
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_br56t")
+bus = &"SFX"

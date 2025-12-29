@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://5adfwqse0wnp"]
+
+[ext_resource type="Texture2D" uid="uid://bsr3cpoe3e4yr" path="res://assets/sprites/environment/Screenshot_2025-12-21_203757-removebg-preview.png" id="1_b5tmi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2wjx"]
+size = Vector2(185, 317)
+
+[node name="Bed" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = 0.0036814827
+scale = Vector2(1.3955444, 1.3430213)
+texture = ExtResource("1_b5tmi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-4.5, 5.5)
+shape = SubResource("RectangleShape2D_p2wjx")
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="."]
+radius = 131.87
+vertices = PackedVector2Array(-101, -159, 92, -156, 92, -156, 90, 167, 90, 167, -98, 166, -98, 166)

@@ -1,0 +1,182 @@
+[gd_scene load_steps=17 format=3 uid="uid://7c1lbllhwddy"]
+
+[ext_resource type="Script" uid="uid://bkwcgyxighf8t" path="res://scenes/ui/extras_menu.gd" id="1_hl8bv"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="2_evfdl"]
+[ext_resource type="AudioStream" uid="uid://cmfcuyorkjfb3" path="res://assets/sfx/Confim.wav" id="3_q0ya7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fcsjn"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l8r8g"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tvwy1"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hl8bv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_evfdl"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mv0jq"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u6gj7"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vupi1"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0hkjb"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5dckn"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dwalj"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oerqn"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqofp"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+
+[node name="ExtrasMenu" type="CanvasLayer"]
+script = ExtResource("1_hl8bv")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_fcsjn")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 143.0
+offset_top = -266.0
+offset_right = 441.0
+offset_bottom = -215.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l8r8g")
+theme_override_styles/focus = SubResource("StyleBoxFlat_tvwy1")
+text = "EXTRAS"
+
+[node name="Label2" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 140.0
+offset_top = -186.0
+offset_right = 1443.0
+offset_bottom = -137.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hl8bv")
+theme_override_styles/focus = SubResource("StyleBoxFlat_evfdl")
+text = "Get to know the developer! visit him at:
+*This project is based on final project of Software and Implementation Testing."
+
+[node name="Label4" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 143.0
+offset_top = -103.0
+offset_right = 843.0
+offset_bottom = -2.0
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hl8bv")
+theme_override_styles/focus = SubResource("StyleBoxFlat_evfdl")
+text = "Special thanks to:
+1. Nur Fajri Azhar S. Kom., M. Kom.
+2. Kalimantan Institute of Technology
+3. My Friends who supported me till the end."
+autowrap_trim_flags = 64
+
+[node name="Label3" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -530.0
+offset_top = -36.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 26
+text = "©2025. Zakaria Fattawari."
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 144.0
+offset_top = 40.0
+offset_right = 541.0
+offset_bottom = 276.0
+grow_vertical = 2
+theme_override_constants/separation = 48
+
+[node name="Instagram" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_mv0jq")
+theme_override_styles/focus = SubResource("StyleBoxFlat_u6gj7")
+text = "INSTAGRAM"
+
+[node name="Github" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_vupi1")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0hkjb")
+text = "GITHUB"
+
+[node name="Facebook" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_5dckn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_dwalj")
+text = "FACEBOOK"
+
+[node name="Back" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_evfdl")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_oerqn")
+theme_override_styles/focus = SubResource("StyleBoxFlat_bqofp")
+text = "BACK"
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_q0ya7")
+bus = &"SFX"

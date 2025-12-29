@@ -1,0 +1,68 @@
+[gd_scene load_steps=7 format=3 uid="uid://dec2r4re2523d"]
+
+[ext_resource type="Script" uid="uid://b4lxdckc2ifnl" path="res://scenes/systems/message_box.gd" id="1_xqbj8"]
+[ext_resource type="AudioStream" uid="uid://cmbedt3onigay" path="res://assets/sfx/key.wav" id="2_c6mw0"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="2_xnc0k"]
+[ext_resource type="AudioStream" uid="uid://ca68ymilupude" path="res://assets/sfx/locked.wav" id="4_u3q2h"]
+[ext_resource type="AudioStream" uid="uid://dm2itdvdnake8" path="res://assets/sfx/open.wav" id="5_h2pe0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xnc0k"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+
+[node name="MessageBox" type="CanvasLayer"]
+process_mode = 3
+layer = 50
+script = ExtResource("1_xqbj8")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Root"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_xnc0k")
+
+[node name="Label" type="RichTextLabel" parent="Root/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_right = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("2_xnc0k")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "A key to escape the hell."
+scroll_active = false
+autowrap_mode = 2
+
+[node name="SfxPickup" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_c6mw0")
+bus = &"SFX"
+
+[node name="SfxDoorFail" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_u3q2h")
+bus = &"SFX"
+
+[node name="SfxDoorOk" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_h2pe0")
+bus = &"SFX"

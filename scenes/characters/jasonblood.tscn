@@ -1,10 +1,14 @@
-[gd_scene load_steps=38 format=3 uid="uid://clauookwniwth"]
+[gd_scene load_steps=41 format=3 uid="uid://clauookwniwth"]
 
 [ext_resource type="Script" uid="uid://b2qvtk12i4b0r" path="res://scenes/characters/jasonblood.gd" id="1_08q8m"]
 [ext_resource type="Texture2D" uid="uid://f57eda07vliy" path="res://assets/sprites/characters/Jason Blood.png" id="1_lx5jq"]
+[ext_resource type="AudioStream" uid="uid://btnew5cgn0w2x" path="res://assets/sfx/Hit.wav" id="3_ejblm"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_08q8m"]
+light_mode = 1
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lx5jq"]
-size = Vector2(84, 93)
+size = Vector2(71, 58)
 
 [sub_resource type="Animation" id="Animation_ejblm"]
 length = 0.001
@@ -338,10 +342,15 @@ states/walk/node = SubResource("AnimationNodeBlendSpace2D_jndhm")
 states/walk/position = Vector2(470, 100)
 transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_mji23"), "idle", "walk", SubResource("AnimationNodeStateMachineTransition_l236y"), "idle", "gun", SubResource("AnimationNodeStateMachineTransition_08q8m"), "walk", "gun", SubResource("AnimationNodeStateMachineTransition_ejblm")]
 
-[node name="jasonblood" type="CharacterBody2D"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_08q8m"]
+size = Vector2(68, 186)
+
+[node name="jasonblood" type="CharacterBody2D" groups=["jasonblood"]]
 script = ExtResource("1_08q8m")
+jumpscare_scene_path = "uid://dpcpx3xe4q5b5"
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_08q8m")
 position = Vector2(-5, -37)
 scale = Vector2(1, 1.01875)
 texture = ExtResource("1_lx5jq")
@@ -349,7 +358,7 @@ hframes = 4
 vframes = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-4, 47.5)
+position = Vector2(-10.5, 65)
 shape = SubResource("RectangleShape2D_lx5jq")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
@@ -363,3 +372,13 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/gun/blend_position = Vector2(0, 0)
 parameters/idle/blend_position = Vector2(-0.00087338686, 0)
 parameters/walk/blend_position = Vector2(-0.002620101, -0.004932761)
+
+[node name="Hitbox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(-9, -2)
+shape = SubResource("RectangleShape2D_08q8m")
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_ejblm")
+bus = &"SFX"

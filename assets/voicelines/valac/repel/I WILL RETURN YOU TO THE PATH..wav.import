@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://lgkvfn4ukl33"
+path="res://.godot/imported/I WILL RETURN YOU TO THE PATH..wav-de30661ea5ee56001e4d077de7b3cec9.sample"
+
+[deps]
+
+source_file="res://assets/voicelines/valac/repel/I WILL RETURN YOU TO THE PATH..wav"
+dest_files=["res://.godot/imported/I WILL RETURN YOU TO THE PATH..wav-de30661ea5ee56001e4d077de7b3cec9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,161 @@
+[gd_scene load_steps=14 format=3 uid="uid://pa16cbsg3avf"]
+
+[ext_resource type="Script" uid="uid://bl6cw0filh88j" path="res://scripts/pause_menu.gd" id="1_f6eus"]
+[ext_resource type="PackedScene" uid="uid://b1m868tlx1508" path="res://scenes/ui/option_menu.tscn" id="2_0bnpd"]
+[ext_resource type="FontFile" uid="uid://bxlhslhv3i3wj" path="res://assets/fonts/faith.otf" id="2_8uki6"]
+[ext_resource type="AudioStream" uid="uid://cmfcuyorkjfb3" path="res://assets/sfx/Confim.wav" id="3_0bnpd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f6eus"]
+bg_color = Color(0.004019165, 0.004019165, 0.004019165, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4inpj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8fwbo"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2rlsb"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_coo1x"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2jkta"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ht4ye"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8uki6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0bnpd"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+process_mode = 3
+layer = 10
+script = ExtResource("1_f6eus")
+option_menu_scene = ExtResource("2_0bnpd")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_f6eus")
+
+[node name="Label" type="Label" parent="Control/Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 158.0
+offset_top = -230.0
+offset_right = 462.0
+offset_bottom = -179.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_8uki6")
+theme_override_font_sizes/font_size = 45
+text = "PAUSED"
+
+[node name="Label2" type="Label" parent="Control/Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -530.0
+offset_top = -36.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_8uki6")
+theme_override_font_sizes/font_size = 26
+text = "©2025. Zakaria Fattawari."
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 157.0
+offset_top = -118.0
+offset_right = 552.0
+offset_bottom = 95.0
+grow_vertical = 2
+theme_override_constants/separation = 48
+
+[node name="Continue" type="Button" parent="Control/Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_8uki6")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_4inpj")
+theme_override_styles/focus = SubResource("StyleBoxFlat_8fwbo")
+text = "CONTINUE"
+
+[node name="Options" type="Button" parent="Control/Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_8uki6")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_2rlsb")
+theme_override_styles/focus = SubResource("StyleBoxFlat_coo1x")
+text = "OPTIONS"
+
+[node name="Main Menu" type="Button" parent="Control/Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_8uki6")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_2jkta")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ht4ye")
+text = "MAIN MENU"
+
+[node name="Label3" type="Label" parent="Control/Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 181.0
+offset_top = 87.0
+offset_right = 899.0
+offset_bottom = 349.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29523852, 0.29523852, 0.29523852, 1)
+theme_override_fonts/font = ExtResource("2_8uki6")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_8uki6")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0bnpd")
+text = "CONTROLS
+Move : WASD / Arrow Keys
+Run : SHIFT
+Interact : E
+Protect Yourself : Directional (WASD) and HOLD SPACE
+Pause / Menu : ESC
+
+When you’re ready to breathe again, close it—
+before it learns the sound of your fear."
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_0bnpd")
+bus = &"SFX"

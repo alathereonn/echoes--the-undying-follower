@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cq3sdv02oxowf"]
+
+[ext_resource type="Script" uid="uid://bjagkvnwsfny" path="res://scenes/lore/lore_paper.gd" id="1_v7llj"]
+[ext_resource type="Texture2D" uid="uid://bbhau7bef4h46" path="res://assets/sprites/items/189848301_m-removebg-preview.png" id="2_kssn1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bdabm"]
+size = Vector2(51, 56)
+
+[node name="LorePaper" type="Area2D" node_paths=PackedStringArray("paper")]
+script = ExtResource("1_v7llj")
+paper = NodePath(".")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(3.5, 13)
+shape = SubResource("RectangleShape2D_bdabm")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(3.703484, 12.011295)
+scale = Vector2(0.10918606, 0.108171165)
+texture = ExtResource("2_kssn1")

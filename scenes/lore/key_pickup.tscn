@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cl1xj4eb476ux"]
+
+[ext_resource type="Script" uid="uid://ctvwkebsjknpv" path="res://scenes/lore/key_pickup.gd" id="1_w6tps"]
+[ext_resource type="Texture2D" uid="uid://dh2va5dmkfsj2" path="res://assets/sprites/items/—Pngtree—a pixel art illustration of_23017458.png" id="2_2f2pk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwhi4"]
+size = Vector2(69, 18)
+
+[node name="KeyPickup" type="Area2D"]
+script = ExtResource("1_w6tps")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = 1.5732303
+scale = Vector2(0.02144224, 0.03214326)
+texture = ExtResource("2_2f2pk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_vwhi4")

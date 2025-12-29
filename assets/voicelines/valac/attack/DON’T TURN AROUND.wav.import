@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://gc6ew8ucqx6f"
+path="res://.godot/imported/DON’T TURN AROUND.wav-bddef0fec433a5b909901a6c353f58a0.sample"
+
+[deps]
+
+source_file="res://assets/voicelines/valac/attack/DON’T TURN AROUND.wav"
+dest_files=["res://.godot/imported/DON’T TURN AROUND.wav-bddef0fec433a5b909901a6c353f58a0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

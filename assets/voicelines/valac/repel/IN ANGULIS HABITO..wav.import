@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://qi7k882nf67e"
+path="res://.godot/imported/IN ANGULIS HABITO..wav-abaf6305f24aaa60ac9b0110baa61d21.sample"
+
+[deps]
+
+source_file="res://assets/voicelines/valac/repel/IN ANGULIS HABITO..wav"
+dest_files=["res://.godot/imported/IN ANGULIS HABITO..wav-abaf6305f24aaa60ac9b0110baa61d21.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

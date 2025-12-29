@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://dvqwm7gekr7sa"]
+
+[ext_resource type="Texture2D" uid="uid://cciakohhwtjru" path="res://assets/sprites/environment/Screenshot_2025-12-21_202433-removebg-preview.png" id="1_m0sn1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vyqg2"]
+size = Vector2(144.45999, 5896.2495)
+
+[node name="Kabinet" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_m0sn1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1.499999, -4)
+scale = Vector2(1.5990587, -0.030867077)
+shape = SubResource("RectangleShape2D_vyqg2")
+
+[node name="NavigationObstacle2D" type="NavigationObstacle2D" parent="."]
+radius = 141.71
+vertices = PackedVector2Array(-122, -95, 119, -95, 117, 89, 115, 88, -122, 89)
